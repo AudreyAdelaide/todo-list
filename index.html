@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="css/style.css">
+      <title>TO DO List</title>
+      <script src="js/script.js" defer></script>
+
+</head>
+<body>
+      <h1>TODO List</h1>
+      <div class="todo__form">
+            <label for="todo">Ajouter une nouvelle tâche</label>
+            <input id="todoform" type="text id="todo" placeholder="Nouvelle tâche" required>
+            <button id="addTodo">envoyer</button>
+      </div>
+
+      <ul id="toDoList">
+            <li id="1">
+                  <label>
+                        <input type="checkbox">
+                        <span class="task-text">toto value</span>
+                  </label>
+                  <button id="edit" class="btn-edit" aria-label="Modifier">✏️</button>
+                  <button id="delete" class="btn-delete" aria-label="Supprimer">🗑️</button>
+            </li>
+      </ul>
+</body>
+</html>
